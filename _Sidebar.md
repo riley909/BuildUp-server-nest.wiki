@@ -1,6 +1,6 @@
-- 🏠 [Home](https://github.com/riley909/BuildUp-server-nest/wiki)
+- 🍒  [Home](https://github.com/riley909/BuildUp-server-nest/wiki)
 
-- 🔧 Project Details
+- 🍋  Project Details
   * [Requirements](https://github.com/riley909/BuildUp-server-nest/wiki/Requirements)
   * [Workflow](https://github.com/riley909/BuildUp-server-nest/wiki/Workflow)
   * [API Document](https://github.com/riley909/BuildUp-server-nest/wiki/API-Document)
